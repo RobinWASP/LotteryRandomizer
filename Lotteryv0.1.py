@@ -23,6 +23,7 @@ while True:
         for x in range(bet_amt):
             randomizer = random.sample(range(1, 42 + 1), 6)
             print("Try Betting these: ", randomizer)
+            continue
     elif(user_input == 2) and (bet_amt <= 6):
         print("NOW IN: 6/45")
         for x in range(bet_amt):
@@ -43,11 +44,12 @@ while True:
         for x in range(bet_amt):
             randomizer = random.sample(range(1, 58 + 1), 6)
             print("Try Betting these: ", randomizer)
-        break
+            
     else:
         print("Try Again Either Bet is out of bounds or Mode selection is incorrect")           
-  
-
+        continue
+    break
+    
 
         
 
